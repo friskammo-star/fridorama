@@ -1,0 +1,1 @@
+import VideoPlayer from'./VideoPlayer';import data from'../response_1774600666105.json';export default function Home(){return(<VideoPlayer data={data}/>)}
